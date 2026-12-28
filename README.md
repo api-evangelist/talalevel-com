@@ -66,23 +66,138 @@
 
 TalaLevel provides an AI‑powered sales CRM and dialer platform that helps businesses manage leads, conduct multichannel outreach via texting, email and LinkedIn, and offers AI coaching for sales reps. The service includes a unified inbox, lead finder tools, and tiered pricing starting at $12 per seat per month. It exposes a REST API at https://app.talalevel.com/api/v1 secured with Bearer workspace keys, and publishes an OpenAPI 3.1 specification at https://talalevel.com/openapi.json.
 
-**Areas:** AI · CRM · Sales · Dialer · Outreach · Company
+**Areas:** Artificial Intelligence · CRM · Sales · Sales Dialer · Outreach · Company
 
 ## TalaLevel on APIs.io
 
 Everything profiled for TalaLevel is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/talalevel-com/](https://apis.io/providers/talalevel-com/)** — or go straight to one of the APIs or properties below.
 
-### APIs (9)
+### APIs (124)
 
-- [TalaLevel Activity API](https://apis.io/apis/talalevel-com/talalevel-com-activity-api/) — A lead's texts, calls and emails. Read only.
-- [TalaLevel AI caller API](https://apis.io/apis/talalevel-com/talalevel-com-ai-caller-api/) — Joey, the AI caller, on a list: preview, start, stop and resume a run.
-- [TalaLevel Batches and waves API](https://apis.io/apis/talalevel-com/talalevel-com-batches-and-waves-api/) — Preview first, then start with the preview's id.
-- [TalaLevel Deals API](https://apis.io/apis/talalevel-com/talalevel-com-deals-api/) — Pipelines, their stages, and the deals on them.
-- [TalaLevel Leads API](https://apis.io/apis/talalevel-com/talalevel-com-leads-api/) — Businesses or people you sell to, with their contacts, status and custom fields.
 - [TalaLevel Lists API](https://apis.io/apis/talalevel-com/talalevel-com-lists-api/) — Saved lists: fixed lists of leads, and filter lists.
 - [TalaLevel Notes API](https://apis.io/apis/talalevel-com/talalevel-com-notes-api/) — Notes on a lead.
 - [TalaLevel Sending API](https://apis.io/apis/talalevel-com/talalevel-com-sending-api/) — One text or one email to a lead, through the same checks as the app.
 - [TalaLevel Tools API](https://apis.io/apis/talalevel-com/talalevel-com-tools-api/) — Every MCP tool as a REST call.
+- [TalaLevel About API](https://apis.io/apis/talalevel-com/talalevel-com-about-api/) — The about API from TalaLevel, for about.
+- [TalaLevel Activity API](https://apis.io/apis/talalevel-com/talalevel-com-activity-api/) — A lead's texts, calls and emails. Read only.
+- [TalaLevel Agencies API](https://apis.io/apis/talalevel-com/talalevel-com-agencies-api/) — The agencies API from TalaLevel, for agencies.
+- [TalaLevel AI Apps API](https://apis.io/apis/talalevel-com/talalevel-com-ai-apps-api/) — The ai_apps API from TalaLevel, for ai_apps.
+- [TalaLevel AI caller API](https://apis.io/apis/talalevel-com/talalevel-com-ai-caller-api/) — Joey, the AI caller, on a list: preview, start, stop and resume a run.
+- [TalaLevel AI Guides API](https://apis.io/apis/talalevel-com/talalevel-com-ai-guides-api/) — The ai_guides API from TalaLevel, for ai_guides.
+- [TalaLevel AI Rehearsals API](https://apis.io/apis/talalevel-com/talalevel-com-ai-rehearsals-api/) — The ai_rehearsals API from TalaLevel, for ai_rehearsals.
+- [TalaLevel AI Runs API](https://apis.io/apis/talalevel-com/talalevel-com-ai-runs-api/) — The ai_runs API from TalaLevel, for ai_runs.
+- [TalaLevel AI Tools API](https://apis.io/apis/talalevel-com/talalevel-com-ai-tools-api/) — The ai_tools API from TalaLevel, for ai_tools.
+- [TalaLevel AI Voices API](https://apis.io/apis/talalevel-com/talalevel-com-ai-voices-api/) — The ai_voices API from TalaLevel, for ai_voices.
+- [TalaLevel Approvals API](https://apis.io/apis/talalevel-com/talalevel-com-approvals-api/) — The approvals API from TalaLevel, for approvals.
+- [TalaLevel Batches and waves API](https://apis.io/apis/talalevel-com/talalevel-com-batches-and-waves-api/) — Preview first, then start with the preview's id.
+- [TalaLevel Batches API](https://apis.io/apis/talalevel-com/talalevel-com-batches-api/) — The batches API from TalaLevel, for batches.
+- [TalaLevel Billing API](https://apis.io/apis/talalevel-com/talalevel-com-billing-api/) — The billing API from TalaLevel, for billing.
+- [TalaLevel Blueprints API](https://apis.io/apis/talalevel-com/talalevel-com-blueprints-api/) — The blueprints API from TalaLevel, for blueprints.
+- [TalaLevel Booking Pages API](https://apis.io/apis/talalevel-com/talalevel-com-booking-pages-api/) — The booking_pages API from TalaLevel, for booking_pages.
+- [TalaLevel Bookings API](https://apis.io/apis/talalevel-com/talalevel-com-bookings-api/) — The bookings API from TalaLevel, for bookings.
+- [TalaLevel Calendar API](https://apis.io/apis/talalevel-com/talalevel-com-calendar-api/) — The calendar API from TalaLevel, for calendar.
+- [TalaLevel Call Reading API](https://apis.io/apis/talalevel-com/talalevel-com-call-reading-api/) — The call_reading API from TalaLevel, for call_reading.
+- [TalaLevel Calls API](https://apis.io/apis/talalevel-com/talalevel-com-calls-api/) — The calls API from TalaLevel, for calls.
+- [TalaLevel Changes API](https://apis.io/apis/talalevel-com/talalevel-com-changes-api/) — The changes API from TalaLevel, for changes.
+- [TalaLevel Channels API](https://apis.io/apis/talalevel-com/talalevel-com-channels-api/) — The channels API from TalaLevel, for channels.
+- [TalaLevel Clients API](https://apis.io/apis/talalevel-com/talalevel-com-clients-api/) — The clients API from TalaLevel, for clients.
+- [TalaLevel Closings API](https://apis.io/apis/talalevel-com/talalevel-com-closings-api/) — The closings API from TalaLevel, for closings.
+- [TalaLevel Coaching API](https://apis.io/apis/talalevel-com/talalevel-com-coaching-api/) — The coaching API from TalaLevel, for coaching.
+- [TalaLevel Contract Files API](https://apis.io/apis/talalevel-com/talalevel-com-contract-files-api/) — The contract_files API from TalaLevel, for contract_files.
+- [TalaLevel Contract Rules API](https://apis.io/apis/talalevel-com/talalevel-com-contract-rules-api/) — The contract_rules API from TalaLevel, for contract_rules.
+- [TalaLevel Contract Templates API](https://apis.io/apis/talalevel-com/talalevel-com-contract-templates-api/) — The contract_templates API from TalaLevel, for contract_templates.
+- [TalaLevel Contracts API](https://apis.io/apis/talalevel-com/talalevel-com-contracts-api/) — The contracts API from TalaLevel, for contracts.
+- [TalaLevel Conversations API](https://apis.io/apis/talalevel-com/talalevel-com-conversations-api/) — The conversations API from TalaLevel, for conversations.
+- [TalaLevel Cover API](https://apis.io/apis/talalevel-com/talalevel-com-cover-api/) — The cover API from TalaLevel, for cover.
+- [TalaLevel Credits API](https://apis.io/apis/talalevel-com/talalevel-com-credits-api/) — The credits API from TalaLevel, for credits.
+- [TalaLevel Crms API](https://apis.io/apis/talalevel-com/talalevel-com-crms-api/) — The crms API from TalaLevel, for crms.
+- [TalaLevel Deals API](https://apis.io/apis/talalevel-com/talalevel-com-deals-api/) — Pipelines, their stages, and the deals on them.
+- [TalaLevel Dial Sessions API](https://apis.io/apis/talalevel-com/talalevel-com-dial-sessions-api/) — The dial_sessions API from TalaLevel, for dial_sessions.
+- [TalaLevel Dialer API](https://apis.io/apis/talalevel-com/talalevel-com-dialer-api/) — The dialer API from TalaLevel, for dialer.
+- [TalaLevel Do Not Call API](https://apis.io/apis/talalevel-com/talalevel-com-do-not-call-api/) — The do_not_call API from TalaLevel, for do_not_call.
+- [TalaLevel Docs API](https://apis.io/apis/talalevel-com/talalevel-com-docs-api/) — The docs API from TalaLevel, for docs.
+- [TalaLevel Email Addresses API](https://apis.io/apis/talalevel-com/talalevel-com-email-addresses-api/) — The email_addresses API from TalaLevel, for email_addresses.
+- [TalaLevel Email API](https://apis.io/apis/talalevel-com/talalevel-com-email-api/) — The email API from TalaLevel, for email.
+- [TalaLevel Email Campaigns API](https://apis.io/apis/talalevel-com/talalevel-com-email-campaigns-api/) — The email_campaigns API from TalaLevel, for email_campaigns.
+- [TalaLevel Email Domains API](https://apis.io/apis/talalevel-com/talalevel-com-email-domains-api/) — The email_domains API from TalaLevel, for email_domains.
+- [TalaLevel Email Optouts API](https://apis.io/apis/talalevel-com/talalevel-com-email-optouts-api/) — The email_optouts API from TalaLevel, for email_optouts.
+- [TalaLevel Email Templates API](https://apis.io/apis/talalevel-com/talalevel-com-email-templates-api/) — The email_templates API from TalaLevel, for email_templates.
+- [TalaLevel Emails API](https://apis.io/apis/talalevel-com/talalevel-com-emails-api/) — The emails API from TalaLevel, for emails.
+- [TalaLevel Enrich API](https://apis.io/apis/talalevel-com/talalevel-com-enrich-api/) — The enrich API from TalaLevel, for enrich.
+- [TalaLevel Events API](https://apis.io/apis/talalevel-com/talalevel-com-events-api/) — The events API from TalaLevel, for events.
+- [TalaLevel Exports API](https://apis.io/apis/talalevel-com/talalevel-com-exports-api/) — The exports API from TalaLevel, for exports.
+- [TalaLevel Fields API](https://apis.io/apis/talalevel-com/talalevel-com-fields-api/) — The fields API from TalaLevel, for fields.
+- [TalaLevel Files API](https://apis.io/apis/talalevel-com/talalevel-com-files-api/) — The files API from TalaLevel, for files.
+- [TalaLevel Find API](https://apis.io/apis/talalevel-com/talalevel-com-find-api/) — The find API from TalaLevel, for find.
+- [TalaLevel Find Runs API](https://apis.io/apis/talalevel-com/talalevel-com-find-runs-api/) — The find_runs API from TalaLevel, for find_runs.
+- [TalaLevel Forms API](https://apis.io/apis/talalevel-com/talalevel-com-forms-api/) — The forms API from TalaLevel, for forms.
+- [TalaLevel Groups API](https://apis.io/apis/talalevel-com/talalevel-com-groups-api/) — The groups API from TalaLevel, for groups.
+- [TalaLevel Imported Calls API](https://apis.io/apis/talalevel-com/talalevel-com-imported-calls-api/) — The imported_calls API from TalaLevel, for imported_calls.
+- [TalaLevel Imports API](https://apis.io/apis/talalevel-com/talalevel-com-imports-api/) — The imports API from TalaLevel, for imports.
+- [TalaLevel Inbound API](https://apis.io/apis/talalevel-com/talalevel-com-inbound-api/) — The inbound API from TalaLevel, for inbound.
+- [TalaLevel Jobs API](https://apis.io/apis/talalevel-com/talalevel-com-jobs-api/) — The jobs API from TalaLevel, for jobs.
+- [TalaLevel Keys API](https://apis.io/apis/talalevel-com/talalevel-com-keys-api/) — The keys API from TalaLevel, for keys.
+- [TalaLevel Lead Files API](https://apis.io/apis/talalevel-com/talalevel-com-lead-files-api/) — The lead_files API from TalaLevel, for lead_files.
+- [TalaLevel Lead Sources API](https://apis.io/apis/talalevel-com/talalevel-com-lead-sources-api/) — The lead_sources API from TalaLevel, for lead_sources.
+- [TalaLevel Leads API](https://apis.io/apis/talalevel-com/talalevel-com-leads-api/) — Businesses or people you sell to, with their contacts, status and custom fields.
+- [TalaLevel Listeners API](https://apis.io/apis/talalevel-com/talalevel-com-listeners-api/) — The listeners API from TalaLevel, for listeners.
+- [TalaLevel Me API](https://apis.io/apis/talalevel-com/talalevel-com-me-api/) — The me API from TalaLevel, for me.
+- [TalaLevel Media API](https://apis.io/apis/talalevel-com/talalevel-com-media-api/) — The media API from TalaLevel, for media.
+- [TalaLevel Meetings API](https://apis.io/apis/talalevel-com/talalevel-com-meetings-api/) — The meetings API from TalaLevel, for meetings.
+- [TalaLevel Memory API](https://apis.io/apis/talalevel-com/talalevel-com-memory-api/) — The memory API from TalaLevel, for memory.
+- [TalaLevel Messages API](https://apis.io/apis/talalevel-com/talalevel-com-messages-api/) — The messages API from TalaLevel, for messages.
+- [TalaLevel Moves API](https://apis.io/apis/talalevel-com/talalevel-com-moves-api/) — The moves API from TalaLevel, for moves.
+- [TalaLevel Needs API](https://apis.io/apis/talalevel-com/talalevel-com-needs-api/) — The needs API from TalaLevel, for needs.
+- [TalaLevel Notetakers API](https://apis.io/apis/talalevel-com/talalevel-com-notetakers-api/) — The notetakers API from TalaLevel, for notetakers.
+- [TalaLevel Numbers API](https://apis.io/apis/talalevel-com/talalevel-com-numbers-api/) — The numbers API from TalaLevel, for numbers.
+- [TalaLevel Openings API](https://apis.io/apis/talalevel-com/talalevel-com-openings-api/) — The openings API from TalaLevel, for openings.
+- [TalaLevel Operations API](https://apis.io/apis/talalevel-com/talalevel-com-operations-api/) — The operations API from TalaLevel, for operations.
+- [TalaLevel Outcomes API](https://apis.io/apis/talalevel-com/talalevel-com-outcomes-api/) — The outcomes API from TalaLevel, for outcomes.
+- [TalaLevel Outreach API](https://apis.io/apis/talalevel-com/talalevel-com-outreach-api/) — The outreach API from TalaLevel, for outreach.
+- [TalaLevel Pages API](https://apis.io/apis/talalevel-com/talalevel-com-pages-api/) — The pages API from TalaLevel, for pages.
+- [TalaLevel Payments API](https://apis.io/apis/talalevel-com/talalevel-com-payments-api/) — The payments API from TalaLevel, for payments.
+- [TalaLevel People API](https://apis.io/apis/talalevel-com/talalevel-com-people-api/) — The people API from TalaLevel, for people.
+- [TalaLevel Phones API](https://apis.io/apis/talalevel-com/talalevel-com-phones-api/) — The phones API from TalaLevel, for phones.
+- [TalaLevel Pipelines API](https://apis.io/apis/talalevel-com/talalevel-com-pipelines-api/) — The pipelines API from TalaLevel, for pipelines.
+- [TalaLevel Playbooks API](https://apis.io/apis/talalevel-com/talalevel-com-playbooks-api/) — The playbooks API from TalaLevel, for playbooks.
+- [TalaLevel Practice API](https://apis.io/apis/talalevel-com/talalevel-com-practice-api/) — The practice API from TalaLevel, for practice.
+- [TalaLevel Preferences API](https://apis.io/apis/talalevel-com/talalevel-com-preferences-api/) — The preferences API from TalaLevel, for preferences.
+- [TalaLevel Prices API](https://apis.io/apis/talalevel-com/talalevel-com-prices-api/) — The prices API from TalaLevel, for prices.
+- [TalaLevel Promises API](https://apis.io/apis/talalevel-com/talalevel-com-promises-api/) — The promises API from TalaLevel, for promises.
+- [TalaLevel Prospects API](https://apis.io/apis/talalevel-com/talalevel-com-prospects-api/) — The prospects API from TalaLevel, for prospects.
+- [TalaLevel Questions API](https://apis.io/apis/talalevel-com/talalevel-com-questions-api/) — The questions API from TalaLevel, for questions.
+- [TalaLevel Recaps API](https://apis.io/apis/talalevel-com/talalevel-com-recaps-api/) — The recaps API from TalaLevel, for recaps.
+- [TalaLevel Records API](https://apis.io/apis/talalevel-com/talalevel-com-records-api/) — The records API from TalaLevel, for records.
+- [TalaLevel Registrations API](https://apis.io/apis/talalevel-com/talalevel-com-registrations-api/) — The registrations API from TalaLevel, for registrations.
+- [TalaLevel Reports API](https://apis.io/apis/talalevel-com/talalevel-com-reports-api/) — The reports API from TalaLevel, for reports.
+- [TalaLevel Requests API](https://apis.io/apis/talalevel-com/talalevel-com-requests-api/) — The requests API from TalaLevel, for requests.
+- [TalaLevel Search API](https://apis.io/apis/talalevel-com/talalevel-com-search-api/) — The search API from TalaLevel, for search.
+- [TalaLevel Searches API](https://apis.io/apis/talalevel-com/talalevel-com-searches-api/) — The searches API from TalaLevel, for searches.
+- [TalaLevel Signals API](https://apis.io/apis/talalevel-com/talalevel-com-signals-api/) — The signals API from TalaLevel, for signals.
+- [TalaLevel Statuses API](https://apis.io/apis/talalevel-com/talalevel-com-statuses-api/) — The statuses API from TalaLevel, for statuses.
+- [TalaLevel Support API](https://apis.io/apis/talalevel-com/talalevel-com-support-api/) — The support API from TalaLevel, for support.
+- [TalaLevel Tala API](https://apis.io/apis/talalevel-com/talalevel-com-tala-api/) — The tala API from TalaLevel, for tala.
+- [TalaLevel Targets API](https://apis.io/apis/talalevel-com/talalevel-com-targets-api/) — The targets API from TalaLevel, for targets.
+- [TalaLevel Tasks API](https://apis.io/apis/talalevel-com/talalevel-com-tasks-api/) — The tasks API from TalaLevel, for tasks.
+- [TalaLevel Team API](https://apis.io/apis/talalevel-com/talalevel-com-team-api/) — The team API from TalaLevel, for team.
+- [TalaLevel Templates API](https://apis.io/apis/talalevel-com/talalevel-com-templates-api/) — The templates API from TalaLevel, for templates.
+- [TalaLevel Text Batches API](https://apis.io/apis/talalevel-com/talalevel-com-text-batches-api/) — The text_batches API from TalaLevel, for text_batches.
+- [TalaLevel Text Templates API](https://apis.io/apis/talalevel-com/talalevel-com-text-templates-api/) — The text_templates API from TalaLevel, for text_templates.
+- [TalaLevel Text Waves API](https://apis.io/apis/talalevel-com/talalevel-com-text-waves-api/) — The text_waves API from TalaLevel, for text_waves.
+- [TalaLevel Texting API](https://apis.io/apis/talalevel-com/talalevel-com-texting-api/) — The texting API from TalaLevel, for texting.
+- [TalaLevel Texts API](https://apis.io/apis/talalevel-com/talalevel-com-texts-api/) — The texts API from TalaLevel, for texts.
+- [TalaLevel Trash API](https://apis.io/apis/talalevel-com/talalevel-com-trash-api/) — The trash API from TalaLevel, for trash.
+- [TalaLevel Usage API](https://apis.io/apis/talalevel-com/talalevel-com-usage-api/) — The usage API from TalaLevel, for usage.
+- [TalaLevel Visitors API](https://apis.io/apis/talalevel-com/talalevel-com-visitors-api/) — The visitors API from TalaLevel, for visitors.
+- [TalaLevel Voice Agents API](https://apis.io/apis/talalevel-com/talalevel-com-voice-agents-api/) — The voice_agents API from TalaLevel, for voice_agents.
+- [TalaLevel Voicemails API](https://apis.io/apis/talalevel-com/talalevel-com-voicemails-api/) — The voicemails API from TalaLevel, for voicemails.
+- [TalaLevel Waits API](https://apis.io/apis/talalevel-com/talalevel-com-waits-api/) — The waits API from TalaLevel, for waits.
+- [TalaLevel Watches API](https://apis.io/apis/talalevel-com/talalevel-com-watches-api/) — The watches API from TalaLevel, for watches.
+- [TalaLevel Waves API](https://apis.io/apis/talalevel-com/talalevel-com-waves-api/) — The waves API from TalaLevel, for waves.
+- [TalaLevel Webhooks API](https://apis.io/apis/talalevel-com/talalevel-com-webhooks-api/) — The webhooks API from TalaLevel, for webhooks.
+- [TalaLevel Workspace API](https://apis.io/apis/talalevel-com/talalevel-com-workspace-api/) — The workspace API from TalaLevel, for workspace.
+- [TalaLevel Linked In API](https://apis.io/apis/talalevel-com/talalevel-com-linked-in-api/) — The Linked In API from TalaLevel, for linked in.
+- [TalaLevel Open API](https://apis.io/apis/talalevel-com/talalevel-com-open-api-api/) — The Open API API from TalaLevel, for open api.
 
 ### Published properties
 
@@ -100,16 +215,23 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [TalaLevel Agentic Access](https://apis.io/agentic-access/talalevel-com/talalevel-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (13)
 
 The data models the API reads and writes.
 
 - [AiRun](https://apis.io/schemas/talalevel-com/talalevel-com-ai-run/)
 - [Call](https://apis.io/schemas/talalevel-com/talalevel-com-call/)
+- [Change](https://apis.io/schemas/talalevel-com/talalevel-com-change/)
 - [Deal](https://apis.io/schemas/talalevel-com/talalevel-com-deal/)
+- [DialSession](https://apis.io/schemas/talalevel-com/talalevel-com-dial-session/)
 - [Email](https://apis.io/schemas/talalevel-com/talalevel-com-email/)
 - [Lead](https://apis.io/schemas/talalevel-com/talalevel-com-lead/)
+- [LeadFilter](https://apis.io/schemas/talalevel-com/talalevel-com-lead-filter/)
+- [LeadFilter2](https://apis.io/schemas/talalevel-com/talalevel-com-lead-filter2/)
+- [List](https://apis.io/schemas/talalevel-com/talalevel-com-list/)
+- [Note](https://apis.io/schemas/talalevel-com/talalevel-com-note/)
 - [Text](https://apis.io/schemas/talalevel-com/talalevel-com-text/)
+- [WorkspaceFile](https://apis.io/schemas/talalevel-com/talalevel-com-workspace-file/)
 
 #### JSON-LD (1)
 
@@ -153,45 +275,57 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 62.9** — strong · rubric 0.27.0 · scored 2026-12-23
+**Kin Score 69.5** — exemplar · rubric 0.43.0 · scored 2026-12-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 69.2 |
+| Discoverability | 85.0 |
+| Contract quality | 68.7 |
 | Contract governance | 79.1 |
-| Operational transparency | 34.2 |
-| Developer ergonomics | 56.4 |
-| Access clarity | 63.7 |
+| Operational transparency | 38.1 |
+| Developer ergonomics | 55.1 |
+| Access clarity | 59.1 |
 
-**Agent readiness 60.4** — agent-ready (gated down from agent-native)
+**Agent readiness 70.9** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | unknown |
-| Reversibility Documented | — |
+| Reversibility Documented | documented (partial credit) |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
-| Idempotency | — |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | partial |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
-| Event Surface Described | unknown |
-| Agent Skills | unknown |
-| Well Known Catalog | yes |
-| Consent Identity | — |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
-| Pagination Ratio | na |
+| Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | yes |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | full |
 
-**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 22.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/talalevel-com/](https://apis.io/providers/talalevel-com/).
 
