@@ -74,15 +74,10 @@ Everything profiled for TalaLevel is published on APIs.io rather than in this re
 
 ### APIs (124)
 
-- [TalaLevel Lists API](https://apis.io/apis/talalevel-com/talalevel-com-lists-api/) — Saved lists: fixed lists of leads, and filter lists.
-- [TalaLevel Notes API](https://apis.io/apis/talalevel-com/talalevel-com-notes-api/) — Notes on a lead.
 - [TalaLevel Sending API](https://apis.io/apis/talalevel-com/talalevel-com-sending-api/) — One text or one email to a lead, through the same checks as the app.
-- [TalaLevel Tools API](https://apis.io/apis/talalevel-com/talalevel-com-tools-api/) — Every MCP tool as a REST call.
 - [TalaLevel About API](https://apis.io/apis/talalevel-com/talalevel-com-about-api/) — The about API from TalaLevel, for about.
-- [TalaLevel Activity API](https://apis.io/apis/talalevel-com/talalevel-com-activity-api/) — A lead's texts, calls and emails. Read only.
 - [TalaLevel Agencies API](https://apis.io/apis/talalevel-com/talalevel-com-agencies-api/) — The agencies API from TalaLevel, for agencies.
 - [TalaLevel AI Apps API](https://apis.io/apis/talalevel-com/talalevel-com-ai-apps-api/) — The ai_apps API from TalaLevel, for ai_apps.
-- [TalaLevel AI caller API](https://apis.io/apis/talalevel-com/talalevel-com-ai-caller-api/) — Joey, the AI caller, on a list: preview, start, stop and resume a run.
 - [TalaLevel AI Guides API](https://apis.io/apis/talalevel-com/talalevel-com-ai-guides-api/) — The ai_guides API from TalaLevel, for ai_guides.
 - [TalaLevel AI Rehearsals API](https://apis.io/apis/talalevel-com/talalevel-com-ai-rehearsals-api/) — The ai_rehearsals API from TalaLevel, for ai_rehearsals.
 - [TalaLevel AI Runs API](https://apis.io/apis/talalevel-com/talalevel-com-ai-runs-api/) — The ai_runs API from TalaLevel, for ai_runs.
@@ -111,7 +106,6 @@ Everything profiled for TalaLevel is published on APIs.io rather than in this re
 - [TalaLevel Cover API](https://apis.io/apis/talalevel-com/talalevel-com-cover-api/) — The cover API from TalaLevel, for cover.
 - [TalaLevel Credits API](https://apis.io/apis/talalevel-com/talalevel-com-credits-api/) — The credits API from TalaLevel, for credits.
 - [TalaLevel Crms API](https://apis.io/apis/talalevel-com/talalevel-com-crms-api/) — The crms API from TalaLevel, for crms.
-- [TalaLevel Deals API](https://apis.io/apis/talalevel-com/talalevel-com-deals-api/) — Pipelines, their stages, and the deals on them.
 - [TalaLevel Dial Sessions API](https://apis.io/apis/talalevel-com/talalevel-com-dial-sessions-api/) — The dial_sessions API from TalaLevel, for dial_sessions.
 - [TalaLevel Dialer API](https://apis.io/apis/talalevel-com/talalevel-com-dialer-api/) — The dialer API from TalaLevel, for dialer.
 - [TalaLevel Do Not Call API](https://apis.io/apis/talalevel-com/talalevel-com-do-not-call-api/) — The do_not_call API from TalaLevel, for do_not_call.
@@ -139,7 +133,6 @@ Everything profiled for TalaLevel is published on APIs.io rather than in this re
 - [TalaLevel Keys API](https://apis.io/apis/talalevel-com/talalevel-com-keys-api/) — The keys API from TalaLevel, for keys.
 - [TalaLevel Lead Files API](https://apis.io/apis/talalevel-com/talalevel-com-lead-files-api/) — The lead_files API from TalaLevel, for lead_files.
 - [TalaLevel Lead Sources API](https://apis.io/apis/talalevel-com/talalevel-com-lead-sources-api/) — The lead_sources API from TalaLevel, for lead_sources.
-- [TalaLevel Leads API](https://apis.io/apis/talalevel-com/talalevel-com-leads-api/) — Businesses or people you sell to, with their contacts, status and custom fields.
 - [TalaLevel Listeners API](https://apis.io/apis/talalevel-com/talalevel-com-listeners-api/) — The listeners API from TalaLevel, for listeners.
 - [TalaLevel Me API](https://apis.io/apis/talalevel-com/talalevel-com-me-api/) — The me API from TalaLevel, for me.
 - [TalaLevel Media API](https://apis.io/apis/talalevel-com/talalevel-com-media-api/) — The media API from TalaLevel, for media.
@@ -196,8 +189,15 @@ Everything profiled for TalaLevel is published on APIs.io rather than in this re
 - [TalaLevel Waves API](https://apis.io/apis/talalevel-com/talalevel-com-waves-api/) — The waves API from TalaLevel, for waves.
 - [TalaLevel Webhooks API](https://apis.io/apis/talalevel-com/talalevel-com-webhooks-api/) — The webhooks API from TalaLevel, for webhooks.
 - [TalaLevel Workspace API](https://apis.io/apis/talalevel-com/talalevel-com-workspace-api/) — The workspace API from TalaLevel, for workspace.
+- [TalaLevel Activity API](https://apis.io/apis/talalevel-com/talalevel-com-activity-api/) — A lead's texts, calls and emails. Read only.
+- [TalaLevel AI caller API](https://apis.io/apis/talalevel-com/talalevel-com-ai-caller-api/) — Joey, the AI caller, on a list: preview, start, stop and resume a run.
+- [TalaLevel Deals API](https://apis.io/apis/talalevel-com/talalevel-com-deals-api/) — Pipelines, their stages, and the deals on them.
+- [TalaLevel Leads API](https://apis.io/apis/talalevel-com/talalevel-com-leads-api/) — Businesses or people you sell to, with their contacts, status and custom fields.
 - [TalaLevel Linked In API](https://apis.io/apis/talalevel-com/talalevel-com-linked-in-api/) — The Linked In API from TalaLevel, for linked in.
+- [TalaLevel Lists API](https://apis.io/apis/talalevel-com/talalevel-com-lists-api/) — Saved lists: fixed lists of leads, and filter lists.
+- [TalaLevel Notes API](https://apis.io/apis/talalevel-com/talalevel-com-notes-api/) — Notes on a lead.
 - [TalaLevel Open API](https://apis.io/apis/talalevel-com/talalevel-com-open-api-api/) — The Open API API from TalaLevel, for open api.
+- [TalaLevel Tools API](https://apis.io/apis/talalevel-com/talalevel-com-tools-api/) — Every MCP tool as a REST call.
 
 ### Published properties
 
@@ -209,28 +209,45 @@ Event-driven and webhook contracts.
 
 - [Talalevel Com Webhooks](https://apis.io/asyncapis/talalevel-com/talalevel-com-webhooks/)
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [talalevel-com-mcp.yml](https://apis.io/servers/talalevel-com/talalevel-com-mcp-yml/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [TalaLevel Agentic Access](https://apis.io/agentic-access/talalevel-com/talalevel-com-agentic-access/)
 
-#### JSON Schema (13)
+#### JSON Schema (24)
 
 The data models the API reads and writes.
 
+- [Agency](https://apis.io/schemas/talalevel-com/talalevel-com-agency/)
+- [AiRehearsal](https://apis.io/schemas/talalevel-com/talalevel-com-ai-rehearsal/)
+- [AiRehearsalTry](https://apis.io/schemas/talalevel-com/talalevel-com-ai-rehearsal-try/)
 - [AiRun](https://apis.io/schemas/talalevel-com/talalevel-com-ai-run/)
+- [AiTool](https://apis.io/schemas/talalevel-com/talalevel-com-ai-tool/)
 - [Call](https://apis.io/schemas/talalevel-com/talalevel-com-call/)
 - [Change](https://apis.io/schemas/talalevel-com/talalevel-com-change/)
+- [Client](https://apis.io/schemas/talalevel-com/talalevel-com-client/)
 - [Deal](https://apis.io/schemas/talalevel-com/talalevel-com-deal/)
 - [DialSession](https://apis.io/schemas/talalevel-com/talalevel-com-dial-session/)
 - [Email](https://apis.io/schemas/talalevel-com/talalevel-com-email/)
+- [FileIn](https://apis.io/schemas/talalevel-com/talalevel-com-file-in/)
+- [Job](https://apis.io/schemas/talalevel-com/talalevel-com-job/)
 - [Lead](https://apis.io/schemas/talalevel-com/talalevel-com-lead/)
 - [LeadFilter](https://apis.io/schemas/talalevel-com/talalevel-com-lead-filter/)
 - [LeadFilter2](https://apis.io/schemas/talalevel-com/talalevel-com-lead-filter2/)
 - [List](https://apis.io/schemas/talalevel-com/talalevel-com-list/)
 - [Note](https://apis.io/schemas/talalevel-com/talalevel-com-note/)
+- [PracticePerson](https://apis.io/schemas/talalevel-com/talalevel-com-practice-person/)
+- [Said](https://apis.io/schemas/talalevel-com/talalevel-com-said/)
 - [Text](https://apis.io/schemas/talalevel-com/talalevel-com-text/)
+- [VoiceAgent](https://apis.io/schemas/talalevel-com/talalevel-com-voice-agent/)
+- [WorkspaceEvent](https://apis.io/schemas/talalevel-com/talalevel-com-workspace-event/)
 - [WorkspaceFile](https://apis.io/schemas/talalevel-com/talalevel-com-workspace-file/)
 
 #### JSON-LD (1)
@@ -272,32 +289,33 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Blog](https://talalevel.com/blog/)
 - [Terms of service](https://talalevel.com/terms)
 - [Privacy policy](https://talalevel.com/privacy)
+- [Status](https://status.talalevel.com)
 
 ## API Evangelist rating
 
-**Kin Score 69.5** — exemplar · rubric 0.43.0 · scored 2026-12-28
+**Kin Score 61.9** — strong · rubric 0.43.0 · scored 2026-12-26
 
 | Facet | Score |
 |---|---|
 | Discoverability | 85.0 |
-| Contract quality | 68.7 |
-| Contract governance | 79.1 |
-| Operational transparency | 38.1 |
+| Contract quality | 74.0 |
+| Contract governance | 22.0 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 55.1 |
-| Access clarity | 59.1 |
+| Access clarity | 53.2 |
 
-**Agent readiness 70.9** — agent-native
+**Agent readiness 56.8** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
-| Idempotency | verified |
+| Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | verified |
+| OpenAPI Examples | — |
 | Rate Limit Signal | verified |
 | Event Surface Described | verified |
 | Agent Skills | documented (partial credit) |
@@ -309,7 +327,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
-| Pagination Ratio | partial |
+| Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
@@ -319,7 +337,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Oss Agent Tooling | na |
 | Cli | na |
 | Oss License Coverage | na |
-| Usage API | yes |
+| Usage API | na |
 | MCP Registry Listing | na |
 | Model Metadata | na |
 | Per Operation Cost Declared | na |
