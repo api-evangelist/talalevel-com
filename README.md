@@ -293,18 +293,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 61.9** — strong · rubric 0.43.0 · scored 2026-12-26
+**Kin Score 65.8** — strong · rubric 0.44.1 · scored 2026-12-29
 
 | Facet | Score |
 |---|---|
 | Discoverability | 85.0 |
-| Contract quality | 74.0 |
+| Contract quality | 71.7 |
 | Contract governance | 22.0 |
-| Operational transparency | 31.0 |
+| Operational transparency | 52.4 |
 | Developer ergonomics | 55.1 |
-| Access clarity | 53.2 |
+| Access clarity | 61.7 |
 
-**Agent readiness 56.8** — agent-ready (gated down from agent-native)
+**Agent readiness 67.4** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -313,9 +313,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
-| Idempotency | — |
+| Idempotency | verified |
 | Error Semantics | verified |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
 | Event Surface Described | verified |
 | Agent Skills | documented (partial credit) |
@@ -327,7 +327,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | yes |
 | Agentic Commerce | — |
-| Pagination Ratio | na |
+| Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 | Onboarding Descriptor | — |
@@ -337,7 +337,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Oss Agent Tooling | na |
 | Cli | na |
 | Oss License Coverage | na |
-| Usage API | na |
+| Usage API | yes |
 | MCP Registry Listing | na |
 | Model Metadata | na |
 | Per Operation Cost Declared | na |
